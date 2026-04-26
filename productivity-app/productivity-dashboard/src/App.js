@@ -74,6 +74,7 @@ function Dashboard(){
             <h1 className="text-3xl font-bold text-center">
               Productivity Dashboard
             </h1>
+            
             <div>
               <h2 className="font-semibold">Greeting</h2>
               <Input
@@ -87,6 +88,7 @@ function Dashboard(){
               </p>
               <p>Name Length: {nameLength}</p>
             </div>
+            
             <Button onClick={() => inputRef.current.focus()} className="w-full">
               Focus Input
             </Button>
@@ -116,5 +118,11 @@ function Dashboard(){
 export default function App(){
   return()
   }
+function greet(name) {
+  return "Hello " + name;
+}
 
+function greet(name: string): string {
+  return "Hello " + name;
+}
 
